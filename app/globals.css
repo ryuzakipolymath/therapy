@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0d0b2b;color:#fbf8ff;font-family:"Cormorant Garamond","Hiragino Mincho ProN","Yu Mincho",serif}
+main{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(1.5rem,6vh,3.5rem);padding:calc(5rem + env(safe-area-inset-top)) 1.5rem calc(2rem + env(safe-area-inset-bottom));text-align:center;overflow:hidden;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 65%,#2a1f6b,#0d0b2b 70%)}
+.stars{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(1px 1px at 20px 30px,#fff,#0000),radial-gradient(1.5px 1.5px at 130px 80px,#c9c2ff,#0000),radial-gradient(1px 1px at 70px 160px,#fff,#0000);background-size:190px 210px;animation:twinkle 5s ease-in-out infinite alternate}
+.two{background-size:310px 270px;animation-delay:-2.5s}
+h1{font-size:clamp(3.8rem,19vw,7.5rem);font-weight:400;line-height:1}
+header p{font-size:clamp(1.25rem,5vw,1.6rem);max-width:24ch;margin:.75rem auto 0;color:#c9c2ff;line-height:1.4}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none}
+button:focus-visible{outline:3px solid #f6c87a;outline-offset:3px}
+.orbit{position:relative;width:min(78vw,42vh,340px);aspect-ratio:1;display:grid;place-items:center}
+.orbit i{pointer-events:none;position:absolute;inset:0;border:1px solid #c9c2ff55;border-radius:50%;animation:spin 24s linear infinite}
+.orbit i::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:#f6c87a;box-shadow:0 0 16px #f6c87a}
+.orbit i+i{inset:13%;animation-duration:15s;animation-direction:reverse}
+.on .orbit i{animation-duration:6s}.on .orbit i+i{animation-duration:4s}
+.play{position:relative;z-index:1;width:48%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 28%,#fff0cf,#f6c87a 40%,#a5608c 100%);box-shadow:0 0 50px #f6c87a66;transition:transform .15s}
+.play:active{transform:scale(.94)}.on .play{animation:glow 3.187s ease-in-out infinite}
+.play svg{width:38%;fill:#1a1248}
+p[role=alert]{min-height:1.5em}
+nav{position:absolute;top:calc(1rem + env(safe-area-inset-top));right:1rem;z-index:2;text-align:right}
+.flag{width:52px;height:52px;border-radius:50%;border:1px solid #c9c2ff66;display:inline-grid;place-items:center}
+ul{list-style:none;margin-top:.5rem;background:#191448;border-radius:16px;padding:.4rem}
+li button{display:flex;align-items:center;gap:.75rem;width:100%;padding:.7rem 1rem;font-size:1.2rem;border-radius:10px}
+li button[aria-current=true]{background:#2a1f6b}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes twinkle{from{opacity:.25}to{opacity:.9}}
+@keyframes glow{50%{box-shadow:0 0 100px #f6c87acc}}
+@media(max-height:500px){main{flex-flow:row wrap;gap:1rem 3rem}h1{font-size:3.5rem}.orbit{width:60vh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.play:disabled{opacity:.5;cursor:wait}
