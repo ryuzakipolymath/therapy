@@ -2,11 +2,11 @@
 import {useEffect,useRef,useState} from "react";
 // code: [name, description, play, pause, language, error]
 const T={
-"pt-BR":["Português (Brasil)","Feche os olhos e ouça o dinheiro entrar. Sem fim.","Tocar","Pausar","Idioma","Não foi possível tocar. Tente de novo."],
-"en-US":["English (US)","Close your eyes and hear the money come in. Endlessly.","Play","Pause","Language","Couldn’t play. Please try again."],
-"es-MX":["Español (México)","Cierra los ojos y escucha cómo entra el dinero. Sin fin.","Reproducir","Pausar","Idioma","No se pudo reproducir. Inténtalo de nuevo."],
-"ja-JP":["日本語","目を閉じて、お金が入る音を。いつまでも。","再生","一時停止","言語","再生できません。もう一度お試しください。"],
-"de-DE":["Deutsch","Schließ die Augen und hör, wie das Geld klingelt. Endlos.","Abspielen","Pause","Sprache","Wiedergabe fehlgeschlagen. Bitte erneut versuchen."]};
+"pt-BR":["Português (Brasil)","Feche os olhos e ouça o som do dinheiro sem fim.","Tocar","Pausar","Idioma","Não foi possível tocar. Tente de novo."],
+"en-US":["English (US)","Close your eyes and listen to the sound of endless money.","Play","Pause","Language","Couldn’t play. Please try again."],
+"es-MX":["Español (México)","Cierra los ojos y escucha el sonido del dinero sin fin.","Reproducir","Pausar","Idioma","No se pudo reproducir. Inténtalo de nuevo."],
+"ja-JP":["日本語","目を閉じて、終わりのないお金の音を聞いてください。","再生","一時停止","言語","再生できません。もう一度お試しください。"],
+"de-DE":["Deutsch","Sluit je ogen en luister naar het geluid van eindeloos geld.","Abspielen","Pause","Sprache","Wiedergabe fehlgeschlagen. Bitte erneut versuchen."]};
 const F={
 "pt-BR":<><path fill="#229e45" d="M0 0h30v20H0z"/><path fill="#f8df00" d="M15 2 28 10 15 18 2 10z"/><circle cx="15" cy="10" r="4.5" fill="#1d3b8b"/></>,
 "en-US":<><path fill="#fff" d="M0 0h30v20H0z"/><path stroke="#b22234" strokeWidth="2.2" d="M0 1h30M0 5.5h30M0 10h30M0 14.5h30M0 19h30"/><path fill="#3c3b6e" d="M0 0h14v11H0z"/></>,
